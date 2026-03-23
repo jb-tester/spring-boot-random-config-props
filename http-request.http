@@ -1,0 +1,9 @@
+@port = 8080
+###
+
+GET http://localhost:{{port}}/asValues
+
+###
+GET http://localhost:{{port}}/asProperties
+
+###
