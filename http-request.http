@@ -1,9 +1,15 @@
-@port = 8080
+@port = 50777
 ###
 
-GET http://localhost:{{port}}/asValues
+GET http://localhost:{{port}}/asValues1
+
+###
+
+GET http://localhost:{{port}}/asValues2
 
 ###
 GET http://localhost:{{port}}/asProperties
 
+###
+GET http://localhost:{{port}}/asEvnProperties
 ###
